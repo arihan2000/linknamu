@@ -3,19 +3,45 @@
 @tailwind utilities;
 
 :root {
-  --background: #f8fafc;
-  --foreground: #0f172a;
+  --foreground: #3b2f2a;
+  --bg-from: #fffaf2;
+  --bg-via: #fdeee2;
+  --bg-to: #fbd9c4;
 }
 
 .dark {
-  --background: #0b1120;
-  --foreground: #e2e8f0;
+  --foreground: #f3e9e1;
+  --bg-from: #1c1613;
+  --bg-via: #241a16;
+  --bg-to: #33221b;
+}
+
+html {
+  background: var(--bg-from);
 }
 
 body {
+  min-height: 100vh;
+  min-height: 100dvh;
   color: var(--foreground);
-  background: var(--background);
-  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
-    "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
-  transition: background-color 0.2s, color 0.2s;
+  background: linear-gradient(
+      160deg,
+      var(--bg-from) 0%,
+      var(--bg-via) 55%,
+      var(--bg-to) 100%
+    )
+    fixed;
+  font-family: "Pretendard Variable", Pretendard, -apple-system,
+    BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI",
+    Roboto, sans-serif;
+  letter-spacing: -0.01em;
+  word-break: keep-all;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
 }

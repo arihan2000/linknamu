@@ -12,9 +12,9 @@ export type LinkItem = {
 
 // TODO: 실제 프로필 정보와 링크로 바꿔 주세요.
 export const profile: Profile = {
-  name: "김클로",
-  bio: "세계 최강 바이브코더",
-  image: "/profile.svg",
+  name: "김민석",
+  bio: "온라인 마케터 | 요즘에는 AI 개발에 관심이 많아요",
+  image: "https://placehold.co/224x224/orange/white/png",
 };
 
 export const links: LinkItem[] = [
